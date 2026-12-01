@@ -1,0 +1,62 @@
+
+body {
+    background-color: #f4f6f5;
+    color: #212529;
+    font-family: Arial, sans-serif;
+}
+
+.card-login {
+    width: 100%;
+    max-width: 420px;
+    border: none;
+    border-radius: 12px;
+}
+
+.logo {
+    color: #14532d;
+    font-weight: bold;
+    letter-spacing: 4px;
+}
+
+.logo-icone {
+    color: #14532d;
+    font-size: 48px;
+}
+
+.btn-matrix {
+    background-color: #14532d;
+    color: white;
+}
+
+.btn-matrix:hover {
+    background-color: #166534;
+    color: white;
+}
+
+.form-control:focus {
+    border-color: #16a34a;
+    box-shadow: 0 0 0 0.2rem rgba(22, 163, 74, 0.15);
+}
+
+.cabecalho {
+    background-color: #14532d;
+    color: white;
+}
+
+.menu-lateral {
+    background-color: white;
+    min-height: calc(100vh - 70px);
+}
+
+.menu-lateral .nav-link {
+    color: #14532d;
+    padding: 12px;
+}
+
+.menu-lateral .nav-link:hover {
+    background-color: #f4f6f5;
+}
+
+.card h3 {
+    color: #14532d;
+}
